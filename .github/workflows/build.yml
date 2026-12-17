@@ -17,6 +17,9 @@ jobs:
       - name: Unzip project
         run: unzip -q my-store.zip
 
+      - name: Set repo link
+        run: sed -i "s#OWNER/REPO#${{ github.repository }}#" my-store/android/app/src/main/java/com/mystore/app/MainActivity.kt
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

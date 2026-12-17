@@ -17,6 +17,9 @@ jobs:
       - name: Unzip project
         run: unzip -q my-store.zip
 
+      - name: Fix code
+        run: sed -i 's/ListView\.LayoutParams(/android.widget.AbsListView.LayoutParams(/' my-store/android/app/src/main/java/com/mystore/app/MainActivity.kt
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

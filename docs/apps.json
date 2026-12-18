@@ -43,5 +43,19 @@
     "size": 84860716,
     "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/br.com.tapps.donotdisturb-v2105\/br.com.tapps.donotdisturb-2105.apk",
     "company": "Tapps Games"
+  },
+  {
+    "name": "Do Not Disturb 2",
+    "package": "br.com.tapps.donotdisturb2",
+    "version": "1.0.82",
+    "versionCode": 188,
+    "description": "",
+    "category": "Kids",
+    "rating": 0,
+    "icon": "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/icons\/br.com.tapps.donotdisturb2-188.png",
+    "screenshots": [],
+    "size": 149305292,
+    "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/br.com.tapps.donotdisturb2-v188\/br.com.tapps.donotdisturb2-188.apk",
+    "company": "Tapps Games"
   }
 ]

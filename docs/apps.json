@@ -1,17 +1,1 @@
-[
-  {
-    "name": "Wassel",
-    "package": "com.fastshare",
-    "version": "1.2",
-    "versionCode": 10,
-    "description": "",
-    "category": "Other",
-    "rating": 0,
-    "icon": "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/icons\/com.fastshare-10.png",
-    "screenshots": [
-      "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/shots\/com.fastshare-10-1.jpg"
-    ],
-    "size": 8698966,
-    "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/com.fastshare-v10\/com.fastshare-10.apk"
-  }
-]
+[]

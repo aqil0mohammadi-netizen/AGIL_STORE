@@ -29,5 +29,19 @@
     "size": 106894422,
     "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/com.playdead.limbo.full-v240\/com.playdead.limbo.full-240.apk",
     "company": "Playdead"
+  },
+  {
+    "name": "Do Not Disturb",
+    "package": "br.com.tapps.donotdisturb",
+    "version": "1.4.67",
+    "versionCode": 2105,
+    "description": "",
+    "category": "Kids",
+    "rating": 0,
+    "icon": "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/icons\/br.com.tapps.donotdisturb-2105.png",
+    "screenshots": [],
+    "size": 84860716,
+    "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/br.com.tapps.donotdisturb-v2105\/br.com.tapps.donotdisturb-2105.apk",
+    "company": "Tapps Games"
   }
 ]

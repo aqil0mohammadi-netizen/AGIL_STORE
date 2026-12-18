@@ -13,20 +13,5 @@
     ],
     "size": 8698966,
     "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/com.fastshare-v10\/com.fastshare-10.apk"
-  },
-  {
-    "name": "LIMBO",
-    "package": "com.playdead.limbo.full",
-    "version": "1.38",
-    "versionCode": 240,
-    "description": "",
-    "category": "Games",
-    "rating": 0,
-    "icon": "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/icons\/com.playdead.limbo.full-240.png",
-    "screenshots": [
-      "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/shots\/com.playdead.limbo.full-240-1.jpg"
-    ],
-    "size": 106894422,
-    "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/com.playdead.limbo.full-v240\/com.playdead.limbo.full-240.apk"
   }
 ]

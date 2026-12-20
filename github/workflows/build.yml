@@ -20,6 +20,12 @@ jobs:
       - name: Set repo link
         run: sed -i "s#OWNER/REPO#${{ github.repository }}#" my-store/android/app/src/main/java/com/mystore/app/MainActivity.kt
 
+      - name: Optional signing key from secrets
+        env:
+          KS: ${{ secrets.STORE_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > my-store/android/app/store.p12; fi
+
       - name: Version
         run: echo "VC=$(( $(date +%s) / 60 ))" >> $GITHUB_ENV
 
@@ -34,6 +40,9 @@ jobs:
 
       - name: Build
         working-directory: my-store/android
+        env:
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          STORE_ALIAS: ${{ secrets.STORE_ALIAS }}
         run: gradle assembleDebug --no-daemon -PappVersionCode=$VC
 
       - uses: actions/upload-artifact@v4
@@ -45,5 +54,14 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: store-${{ env.VC }}
-          name: AL STORE ${{ env.VC }}
+          name: AL PLAY STORE ${{ env.VC }}
           files: my-store/android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Clean old store releases
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 300 --json tagName,createdAt \
+            --jq '[.[] | select(.tagName | startswith("store-"))] | sort_by(.createdAt) | reverse | .[10:] | .[].tagName' \
+            | while read -r tag; do gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag -y; done

@@ -57,5 +57,22 @@
     "size": 149305292,
     "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/br.com.tapps.donotdisturb2-v188\/br.com.tapps.donotdisturb2-188.apk",
     "company": "Tapps Games"
+  },
+  {
+    "name": "Messages",
+    "package": "com.my.messages",
+    "version": "6.0",
+    "versionCode": 6,
+    "description": "",
+    "category": "AL",
+    "rating": 0,
+    "icon": "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/icons\/com.my.messages-6.png",
+    "banner": "",
+    "screenshots": [],
+    "size": 2588572,
+    "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/com.my.messages-v6\/com.my.messages-6.apk",
+    "sha256": "e7ca7b400e8bf50de3075d741f7c16a45b63a3215d412d7e58b6af93b42ac8f1",
+    "whatsNew": "",
+    "company": ""
   }
 ]

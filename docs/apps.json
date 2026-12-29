@@ -74,5 +74,22 @@
     "sha256": "e7ca7b400e8bf50de3075d741f7c16a45b63a3215d412d7e58b6af93b42ac8f1",
     "whatsNew": "",
     "company": ""
+  },
+  {
+    "name": "Gallery",
+    "package": "com.example.gallery",
+    "version": "24.0",
+    "versionCode": 27,
+    "description": "",
+    "category": "Apps",
+    "rating": 0,
+    "icon": "https:\/\/raw.githubusercontent.com\/aqil0mohammadi-netizen\/AGIL_STORE\/main\/docs\/icons\/com.example.gallery-27.png",
+    "banner": "",
+    "screenshots": [],
+    "size": 261719,
+    "apk": "https:\/\/github.com\/aqil0mohammadi-netizen\/AGIL_STORE\/releases\/download\/com.example.gallery-v27\/com.example.gallery-27.apk",
+    "sha256": "fd5084fd5f4229e0c7037da910fff68767a6e6cbece9d0739c54f9b001daaf78",
+    "whatsNew": "",
+    "company": "AL"
   }
 ]
